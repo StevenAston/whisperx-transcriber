@@ -1,0 +1,6 @@
+whisperx
+pydub
+torch
+torchaudio
+torchvision
+pyannote.audio
